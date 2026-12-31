@@ -1,0 +1,52 @@
+[
+  {
+    "id": "laptops",
+    "title": "Laptop loans",
+    "text": "Laptop rentals are due within seven days. A late fee of $10 per day applies after the due date. Equipment must be returned to the service desk with its charger."
+  },
+  {
+    "id": "vendors",
+    "title": "Vendor payments",
+    "text": "Vendor payments are processed every Friday. Invoices require manager approval before payment is released. Submit invoices using the accounts payable portal."
+  },
+  {
+    "id": "travel",
+    "title": "Travel reimbursement",
+    "text": "Travel expense claims must be submitted within 30 days of returning. Receipts are required for purchases over $25. Approved claims are reimbursed through payroll."
+  },
+  {
+    "id": "passwords",
+    "title": "Account recovery",
+    "text": "To reset a forgotten password, use the account recovery portal and verify your identity using your registered authentication method. Contact the IT service desk if recovery fails."
+  },
+  {
+    "id": "training",
+    "title": "Training budget",
+    "text": "Employees may request up to $500 per fiscal year for approved professional development courses. Obtain supervisor approval before registering."
+  },
+  {
+    "id": "returns",
+    "title": "Product returns",
+    "text": "Unused merchandise may be returned within 14 days with a receipt. Refunds go to the original payment method. Customized merchandise cannot be returned."
+  },
+  {
+    "id": "rooms",
+    "title": "Room booking",
+    "text": "Meeting rooms can be reserved for up to four hours using the shared scheduling calendar. Cancel reservations at least one hour before the start time."
+  },
+  {
+    "id": "security",
+    "title": "Access cards",
+    "text": "Lost access badges must be reported to campus security immediately. Replacement cards are available from the building reception desk."
+  },
+  {
+    "id": "inventory",
+    "title": "Inventory audit",
+    "text": "Inventory counts are performed on the first Monday of each month. Report discrepancies to the operations manager before the end of the day."
+  },
+  {
+    "id": "parking",
+    "title": "Parking permits",
+    "text": "Parking permits are valid for one semester. Visitors may purchase a daily permit at the parking office."
+  }
+]

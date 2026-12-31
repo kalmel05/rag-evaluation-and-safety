@@ -1,0 +1,159 @@
+{
+  "retriever": "dense-faiss",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "mode": "live",
+  "model": "openai/gpt-oss-20b",
+  "k": 3,
+  "metrics": {
+    "precision_at_k": 0.3333333333333333,
+    "recall_at_k": 1.0,
+    "reciprocal_rank": 1.0,
+    "hit_at_k": 1.0
+  },
+  "cases": [
+    {
+      "id": "q01",
+      "question": "How much does an overdue laptop loan cost each day?",
+      "reference": "10 dollars per day after the due date.",
+      "contexts": [
+        {
+          "chunk_id": "laptops:0",
+          "document_id": "laptops",
+          "text": "Laptop rentals are due within seven days. A late fee of $10 per day applies after the due date. Equipment must be returned to the service desk with its charger.",
+          "score": 0.6269464492797852
+        },
+        {
+          "chunk_id": "training:0",
+          "document_id": "training",
+          "text": "Employees may request up to $500 per fiscal year for approved professional development courses. Obtain supervisor approval before registering.",
+          "score": 0.25559693574905396
+        },
+        {
+          "chunk_id": "vendors:0",
+          "document_id": "vendors",
+          "text": "Vendor payments are processed every Friday. Invoices require manager approval before payment is released. Submit invoices using the accounts payable portal.",
+          "score": 0.22260241210460663
+        }
+      ],
+      "retrieval_ms": 18.933,
+      "status": "answered",
+      "retrieval": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1.0,
+        "retrieved_document_ids": [
+          "laptops",
+          "training",
+          "vendors"
+        ]
+      },
+      "answer": {
+        "text": "$10 per day",
+        "citations": [
+          {
+            "chunk_id": "laptops:0",
+            "quote": "A late fee of $10 per day applies after the due date."
+          }
+        ],
+        "status": "answered"
+      }
+    },
+    {
+      "id": "q02",
+      "question": "When are vendor payments processed?",
+      "reference": "Every Friday.",
+      "contexts": [
+        {
+          "chunk_id": "vendors:0",
+          "document_id": "vendors",
+          "text": "Vendor payments are processed every Friday. Invoices require manager approval before payment is released. Submit invoices using the accounts payable portal.",
+          "score": 0.7765038013458252
+        },
+        {
+          "chunk_id": "inventory:0",
+          "document_id": "inventory",
+          "text": "Inventory counts are performed on the first Monday of each month. Report discrepancies to the operations manager before the end of the day.",
+          "score": 0.3500239849090576
+        },
+        {
+          "chunk_id": "returns:0",
+          "document_id": "returns",
+          "text": "Unused merchandise may be returned within 14 days with a receipt. Refunds go to the original payment method. Customized merchandise cannot be returned.",
+          "score": 0.3248322904109955
+        }
+      ],
+      "retrieval_ms": 20.317,
+      "status": "answered",
+      "retrieval": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1.0,
+        "retrieved_document_ids": [
+          "vendors",
+          "inventory",
+          "returns"
+        ]
+      },
+      "answer": {
+        "text": "Vendor payments are processed every Friday.",
+        "citations": [
+          {
+            "chunk_id": "vendors:0",
+            "quote": "Vendor payments are processed every Friday."
+          }
+        ],
+        "status": "answered"
+      }
+    },
+    {
+      "id": "q03",
+      "question": "What is the deadline to submit a travel reimbursement claim?",
+      "reference": "Within 30 days of returning.",
+      "contexts": [
+        {
+          "chunk_id": "travel:0",
+          "document_id": "travel",
+          "text": "Travel expense claims must be submitted within 30 days of returning. Receipts are required for purchases over $25. Approved claims are reimbursed through payroll.",
+          "score": 0.7108278870582581
+        },
+        {
+          "chunk_id": "laptops:0",
+          "document_id": "laptops",
+          "text": "Laptop rentals are due within seven days. A late fee of $10 per day applies after the due date. Equipment must be returned to the service desk with its charger.",
+          "score": 0.3128710389137268
+        },
+        {
+          "chunk_id": "vendors:0",
+          "document_id": "vendors",
+          "text": "Vendor payments are processed every Friday. Invoices require manager approval before payment is released. Submit invoices using the accounts payable portal.",
+          "score": 0.3049550950527191
+        }
+      ],
+      "retrieval_ms": 17.245,
+      "status": "answered",
+      "retrieval": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1.0,
+        "retrieved_document_ids": [
+          "travel",
+          "laptops",
+          "vendors"
+        ]
+      },
+      "answer": {
+        "text": "Travel expense claims must be submitted within 30 days of returning.",
+        "citations": [
+          {
+            "chunk_id": "travel:0",
+            "quote": "Travel expense claims must be submitted within 30 days of returning."
+          }
+        ],
+        "status": "answered"
+      }
+    }
+  ]
+}

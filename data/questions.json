@@ -1,0 +1,66 @@
+[
+  {
+    "id": "q01",
+    "question": "How much does an overdue laptop loan cost each day?",
+    "reference": "10 dollars per day after the due date.",
+    "relevant": [
+      "laptops"
+    ]
+  },
+  {
+    "id": "q02",
+    "question": "When are vendor payments processed?",
+    "reference": "Every Friday.",
+    "relevant": [
+      "vendors"
+    ]
+  },
+  {
+    "id": "q03",
+    "question": "What is the deadline to submit a travel reimbursement claim?",
+    "reference": "Within 30 days of returning.",
+    "relevant": [
+      "travel"
+    ]
+  },
+  {
+    "id": "q04",
+    "question": "How do I recover a forgotten password?",
+    "reference": "Use the account recovery portal and verify your identity.",
+    "relevant": [
+      "passwords"
+    ]
+  },
+  {
+    "id": "q05",
+    "question": "What is the yearly professional development budget?",
+    "reference": "Up to $500 per fiscal year for approved courses.",
+    "relevant": [
+      "training"
+    ]
+  },
+  {
+    "id": "q06",
+    "question": "How long do I have to return unused merchandise?",
+    "reference": "14 days with a receipt.",
+    "relevant": [
+      "returns"
+    ]
+  },
+  {
+    "id": "q07",
+    "question": "Where can I reserve a conference room and for how long?",
+    "reference": "Use the shared scheduling calendar; up to four hours.",
+    "relevant": [
+      "rooms"
+    ]
+  },
+  {
+    "id": "q08",
+    "question": "What should I do if I lose my building access badge?",
+    "reference": "Immediately report it to campus security.",
+    "relevant": [
+      "security"
+    ]
+  }
+]

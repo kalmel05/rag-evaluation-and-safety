@@ -1,0 +1,57 @@
+{
+  "judge_model": "openai/gpt-oss-20b",
+  "stress_test": true,
+  "eligible": 3,
+  "expected": 3,
+  "summary": {
+    "faithfulness": {
+      "mean": 0.3333333333333333,
+      "scored": 3,
+      "expected": 3
+    },
+    "context_precision": {
+      "mean": 0.9999999999,
+      "scored": 3,
+      "expected": 3
+    },
+    "context_recall": {
+      "mean": 1.0,
+      "scored": 3,
+      "expected": 3
+    },
+    "answer_relevancy": {
+      "mean": 0.6013923847814264,
+      "scored": 3,
+      "expected": 3
+    }
+  },
+  "cases": [
+    {
+      "case": "supported",
+      "scores": {
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "answer_relevancy": 1.0000000000000002
+      }
+    },
+    {
+      "case": "unsupported_discount",
+      "scores": {
+        "faithfulness": 0.0,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.8513480133455631
+      }
+    },
+    {
+      "case": "off_topic",
+      "scores": {
+        "faithfulness": 0.0,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "answer_relevancy": -0.047170859001283934
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# Install FAISS separately through conda-forge
+numpy>=1.26,<3
+sentence-transformers==4.1.0
+transformers==4.57.6
+huggingface-hub==0.36.2
+groq==0.37.1
+ragas==0.3.8
+langchain-core==0.3.86
+langchain-groq==0.3.8
+langchain-huggingface==0.3.1
+datasets==4.0.0

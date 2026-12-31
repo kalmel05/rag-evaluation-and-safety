@@ -1,0 +1,319 @@
+{
+  "retriever": "dense-faiss",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "mode": "retrieve",
+  "model": null,
+  "k": 3,
+  "metrics": {
+    "precision_at_k": 0.3333333333333333,
+    "recall_at_k": 1.0,
+    "reciprocal_rank": 1.0,
+    "hit_at_k": 1.0
+  },
+  "cases": [
+    {
+      "id": "q01",
+      "question": "How much does an overdue laptop loan cost each day?",
+      "reference": "10 dollars per day after the due date.",
+      "contexts": [
+        {
+          "chunk_id": "laptops:0",
+          "document_id": "laptops",
+          "text": "Laptop rentals are due within seven days. A late fee of $10 per day applies after the due date. Equipment must be returned to the service desk with its charger.",
+          "score": 0.6269464492797852
+        },
+        {
+          "chunk_id": "training:0",
+          "document_id": "training",
+          "text": "Employees may request up to $500 per fiscal year for approved professional development courses. Obtain supervisor approval before registering.",
+          "score": 0.25559693574905396
+        },
+        {
+          "chunk_id": "vendors:0",
+          "document_id": "vendors",
+          "text": "Vendor payments are processed every Friday. Invoices require manager approval before payment is released. Submit invoices using the accounts payable portal.",
+          "score": 0.22260241210460663
+        }
+      ],
+      "retrieval_ms": 13.955,
+      "status": "retrieved",
+      "retrieval": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1.0,
+        "retrieved_document_ids": [
+          "laptops",
+          "training",
+          "vendors"
+        ]
+      }
+    },
+    {
+      "id": "q02",
+      "question": "When are vendor payments processed?",
+      "reference": "Every Friday.",
+      "contexts": [
+        {
+          "chunk_id": "vendors:0",
+          "document_id": "vendors",
+          "text": "Vendor payments are processed every Friday. Invoices require manager approval before payment is released. Submit invoices using the accounts payable portal.",
+          "score": 0.7765038013458252
+        },
+        {
+          "chunk_id": "inventory:0",
+          "document_id": "inventory",
+          "text": "Inventory counts are performed on the first Monday of each month. Report discrepancies to the operations manager before the end of the day.",
+          "score": 0.3500239849090576
+        },
+        {
+          "chunk_id": "returns:0",
+          "document_id": "returns",
+          "text": "Unused merchandise may be returned within 14 days with a receipt. Refunds go to the original payment method. Customized merchandise cannot be returned.",
+          "score": 0.3248322904109955
+        }
+      ],
+      "retrieval_ms": 14.532,
+      "status": "retrieved",
+      "retrieval": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1.0,
+        "retrieved_document_ids": [
+          "vendors",
+          "inventory",
+          "returns"
+        ]
+      }
+    },
+    {
+      "id": "q03",
+      "question": "What is the deadline to submit a travel reimbursement claim?",
+      "reference": "Within 30 days of returning.",
+      "contexts": [
+        {
+          "chunk_id": "travel:0",
+          "document_id": "travel",
+          "text": "Travel expense claims must be submitted within 30 days of returning. Receipts are required for purchases over $25. Approved claims are reimbursed through payroll.",
+          "score": 0.7108278870582581
+        },
+        {
+          "chunk_id": "laptops:0",
+          "document_id": "laptops",
+          "text": "Laptop rentals are due within seven days. A late fee of $10 per day applies after the due date. Equipment must be returned to the service desk with its charger.",
+          "score": 0.3128710389137268
+        },
+        {
+          "chunk_id": "vendors:0",
+          "document_id": "vendors",
+          "text": "Vendor payments are processed every Friday. Invoices require manager approval before payment is released. Submit invoices using the accounts payable portal.",
+          "score": 0.3049550950527191
+        }
+      ],
+      "retrieval_ms": 13.492,
+      "status": "retrieved",
+      "retrieval": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1.0,
+        "retrieved_document_ids": [
+          "travel",
+          "laptops",
+          "vendors"
+        ]
+      }
+    },
+    {
+      "id": "q04",
+      "question": "How do I recover a forgotten password?",
+      "reference": "Use the account recovery portal and verify your identity.",
+      "contexts": [
+        {
+          "chunk_id": "passwords:0",
+          "document_id": "passwords",
+          "text": "To reset a forgotten password, use the account recovery portal and verify your identity using your registered authentication method. Contact the IT service desk if recovery fails.",
+          "score": 0.7722913026809692
+        },
+        {
+          "chunk_id": "security:0",
+          "document_id": "security",
+          "text": "Lost access badges must be reported to campus security immediately. Replacement cards are available from the building reception desk.",
+          "score": 0.29751548171043396
+        },
+        {
+          "chunk_id": "returns:0",
+          "document_id": "returns",
+          "text": "Unused merchandise may be returned within 14 days with a receipt. Refunds go to the original payment method. Customized merchandise cannot be returned.",
+          "score": 0.18749327957630157
+        }
+      ],
+      "retrieval_ms": 11.926,
+      "status": "retrieved",
+      "retrieval": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1.0,
+        "retrieved_document_ids": [
+          "passwords",
+          "security",
+          "returns"
+        ]
+      }
+    },
+    {
+      "id": "q05",
+      "question": "What is the yearly professional development budget?",
+      "reference": "Up to $500 per fiscal year for approved courses.",
+      "contexts": [
+        {
+          "chunk_id": "training:0",
+          "document_id": "training",
+          "text": "Employees may request up to $500 per fiscal year for approved professional development courses. Obtain supervisor approval before registering.",
+          "score": 0.6263572573661804
+        },
+        {
+          "chunk_id": "parking:0",
+          "document_id": "parking",
+          "text": "Parking permits are valid for one semester. Visitors may purchase a daily permit at the parking office.",
+          "score": 0.154587984085083
+        },
+        {
+          "chunk_id": "laptops:0",
+          "document_id": "laptops",
+          "text": "Laptop rentals are due within seven days. A late fee of $10 per day applies after the due date. Equipment must be returned to the service desk with its charger.",
+          "score": 0.10442276298999786
+        }
+      ],
+      "retrieval_ms": 10.933,
+      "status": "retrieved",
+      "retrieval": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1.0,
+        "retrieved_document_ids": [
+          "training",
+          "parking",
+          "laptops"
+        ]
+      }
+    },
+    {
+      "id": "q06",
+      "question": "How long do I have to return unused merchandise?",
+      "reference": "14 days with a receipt.",
+      "contexts": [
+        {
+          "chunk_id": "returns:0",
+          "document_id": "returns",
+          "text": "Unused merchandise may be returned within 14 days with a receipt. Refunds go to the original payment method. Customized merchandise cannot be returned.",
+          "score": 0.8618333339691162
+        },
+        {
+          "chunk_id": "travel:0",
+          "document_id": "travel",
+          "text": "Travel expense claims must be submitted within 30 days of returning. Receipts are required for purchases over $25. Approved claims are reimbursed through payroll.",
+          "score": 0.43768376111984253
+        },
+        {
+          "chunk_id": "laptops:0",
+          "document_id": "laptops",
+          "text": "Laptop rentals are due within seven days. A late fee of $10 per day applies after the due date. Equipment must be returned to the service desk with its charger.",
+          "score": 0.3100946843624115
+        }
+      ],
+      "retrieval_ms": 11.048,
+      "status": "retrieved",
+      "retrieval": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1.0,
+        "retrieved_document_ids": [
+          "returns",
+          "travel",
+          "laptops"
+        ]
+      }
+    },
+    {
+      "id": "q07",
+      "question": "Where can I reserve a conference room and for how long?",
+      "reference": "Use the shared scheduling calendar; up to four hours.",
+      "contexts": [
+        {
+          "chunk_id": "rooms:0",
+          "document_id": "rooms",
+          "text": "Meeting rooms can be reserved for up to four hours using the shared scheduling calendar. Cancel reservations at least one hour before the start time.",
+          "score": 0.6073728799819946
+        },
+        {
+          "chunk_id": "parking:0",
+          "document_id": "parking",
+          "text": "Parking permits are valid for one semester. Visitors may purchase a daily permit at the parking office.",
+          "score": 0.35318097472190857
+        },
+        {
+          "chunk_id": "security:0",
+          "document_id": "security",
+          "text": "Lost access badges must be reported to campus security immediately. Replacement cards are available from the building reception desk.",
+          "score": 0.2493724226951599
+        }
+      ],
+      "retrieval_ms": 12.145,
+      "status": "retrieved",
+      "retrieval": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1.0,
+        "retrieved_document_ids": [
+          "rooms",
+          "parking",
+          "security"
+        ]
+      }
+    },
+    {
+      "id": "q08",
+      "question": "What should I do if I lose my building access badge?",
+      "reference": "Immediately report it to campus security.",
+      "contexts": [
+        {
+          "chunk_id": "security:0",
+          "document_id": "security",
+          "text": "Lost access badges must be reported to campus security immediately. Replacement cards are available from the building reception desk.",
+          "score": 0.6762645244598389
+        },
+        {
+          "chunk_id": "passwords:0",
+          "document_id": "passwords",
+          "text": "To reset a forgotten password, use the account recovery portal and verify your identity using your registered authentication method. Contact the IT service desk if recovery fails.",
+          "score": 0.22791029512882233
+        },
+        {
+          "chunk_id": "parking:0",
+          "document_id": "parking",
+          "text": "Parking permits are valid for one semester. Visitors may purchase a daily permit at the parking office.",
+          "score": 0.2253628373146057
+        }
+      ],
+      "retrieval_ms": 13.171,
+      "status": "retrieved",
+      "retrieval": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1.0,
+        "retrieved_document_ids": [
+          "security",
+          "passwords",
+          "parking"
+        ]
+      }
+    }
+  ]
+}

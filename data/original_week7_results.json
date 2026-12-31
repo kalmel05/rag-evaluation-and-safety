@@ -1,0 +1,20 @@
+{
+  "provenance": "Transcribed from saved execution outputs in the supplied Week 7 notebook. Historical two-row experiments; not results from this implementation.",
+  "metrics": {
+    "initial_faithfulness": 0.0,
+    "initial_context_precision": 0.5,
+    "initial_context_recall": 0.5,
+    "degraded_context_precision": 1.0,
+    "degraded_context_recall": 1.0,
+    "supported_faithfulness": 0.75,
+    "hallucinated_faithfulness": 0.8333,
+    "offtopic_answer_similarity": 0.338
+  },
+  "guardrails": {
+    "pii_correct": 4,
+    "pii_total": 5,
+    "domain_correct": 4,
+    "domain_total": 4,
+    "known_false_positive": "unformatted 10-digit order identifier"
+  }
+}
